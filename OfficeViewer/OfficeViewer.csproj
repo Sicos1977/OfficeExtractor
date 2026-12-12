@@ -30,7 +30,7 @@
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.8" />
     <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.8" />
     <PackageReference Include="System.Text.Encodings.Web" Version="10.0.8" />
-    <PackageReference Include="System.Text.Json" Version="10.0.8" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
     <PackageReference Include="UTF.Unknown" Version="2.6.0" />
   </ItemGroup>
   <ItemGroup>
